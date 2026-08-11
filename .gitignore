@@ -1,0 +1,4 @@
+dados_origem.xlsx
+dados_destino.xlsx
+__pycache__/
+*.pyc
